@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/cat.png" width="96" alt="Catnewz">
+  <img src="assets/app-icon.png" width="160" alt="Catnewz">
   <h1>Catnewz</h1>
   <p><b>Katzen-Nachrichten, automatisch nach Stimmung sortiert.</b><br>
   <i>Cat news, automatically sorted by mood.</i></p>
@@ -25,6 +25,7 @@ Paywall-Erkennung, Lesemodus – **ohne Werbung, ohne Tracking, ohne Konto**.
 ### 📺 Kodi
 Catnewz gibt es auch als eigenständiges Kodi-Add-on – ohne App und ohne Handy (Kodi 19–22; Raspberry Pi/LibreELEC, Windows, Android TV, Linux).
 - **[Kodi-Repository herunterladen »](https://github.com/DevCatSKZ/kodi-repo/raw/main/repository.devcatskz.zip)** (DevCatSKZ Repository). Damit bekommt das Add-on Updates automatisch.
+- **[Catnewz für Kodi direkt herunterladen (ZIP) »](https://github.com/DevCatSKZ/kodi-repo/raw/main/downloads/Catnewz-Kodi-alle-Geraete.zip)** · immer die neueste Version, aber ohne automatische Updates · in Kodi *Aus ZIP-Datei installieren*.
 - Ohne Download direkt am Fernseher: in Kodi als Quelle `https://devcatskz.github.io/kodi-repo/` hinzufügen.
 - Danach *Aus ZIP-Datei installieren* → Repository, dann *Aus Repository installieren* → DevCatSKZ Repository → Programm-Add-ons → Catnewz.
 
@@ -48,6 +49,7 @@ reader mode – **no ads, no tracking, no account**.
 ### 📺 Kodi
 Catnewz is also available as a standalone Kodi add-on – no app or phone needed (Kodi 19–22; Raspberry Pi/LibreELEC, Windows, Android TV, Linux).
 - **[Download the Kodi repository »](https://github.com/DevCatSKZ/kodi-repo/raw/main/repository.devcatskz.zip)** (DevCatSKZ Repository). With it, the add-on updates automatically.
+- **[Download Catnewz for Kodi directly (ZIP) »](https://github.com/DevCatSKZ/kodi-repo/raw/main/downloads/Catnewz-Kodi-alle-Geraete.zip)** · always the latest version, but without automatic updates · in Kodi *Install from zip file*.
 - No download needed on the TV: add `https://devcatskz.github.io/kodi-repo/` as a source in Kodi.
 - Then *Install from zip file* → repository, then *Install from repository* → DevCatSKZ Repository → Program add-ons → Catnewz.
 
